@@ -4,7 +4,7 @@
 
 **혼자 와도, 둘이 와도 재밌는 부산, 부팅 (BU-TING)**
 
-![React Native](https://img.shields.io/badge/React_Native-0.85.3-61DAFB?style=flat-square&logo=react&logoColor=111827)
+![React Native](https://img.shields.io/badge/React_Native-Mobile-61DAFB?style=flat-square&logo=react&logoColor=111827)
 ![Next.js](https://img.shields.io/badge/Next.js-Frontend-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-Backend-6DB33F?style=flat-square&logo=spring&logoColor=white)
 
